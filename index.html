@@ -1,6 +1,5 @@
 <!DOCTYPE html>
-<html lang="id">
-<head>
+<html lang="id"><head>
     <meta charset="UTF-8">
     <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' https://cdn.sheetjs.com; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data: blob: https:; media-src https:; connect-src data: blob: https://api.github.com; frame-src 'self' about:; base-uri 'none'; form-action 'none'; object-src 'none'">
     <meta name="referrer" content="no-referrer">
@@ -43,8 +42,8 @@
 
     <!-- Google Fonts: Cinzel, Cormorant Garamond, & Plus Jakarta Sans -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&amp;family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
 
     <style id="app-style">
         :root {
@@ -245,17 +244,15 @@
     <canvas id="snowCanvas"></canvas>
 
     <!-- Tombol Kontrol Musik Natal (Pojok Kiri Bawah) -->
-    <button id="audioControlBtn" onclick="toggleBackgroundMusic()" title="Putar / Jeda Musik Latar"
-        class="fixed bottom-3 left-3 sm:bottom-4 sm:left-4 z-40 hidden items-center gap-2 px-3 py-1.5 rounded-full bg-[#4a0511]/90 border border-[#f5df9c]/40 text-[#f5df9c] hover:border-[#f5df9c] text-xs font-sans-ui shadow-lg backdrop-blur-md transition">
+    <button id="audioControlBtn" onclick="toggleBackgroundMusic()" title="Putar / Jeda Musik Latar" class="fixed bottom-3 left-3 sm:bottom-4 sm:left-4 z-40 hidden items-center gap-2 px-3 py-1.5 rounded-full bg-[#4a0511]/90 border border-[#f5df9c]/40 text-[#f5df9c] hover:border-[#f5df9c] text-xs font-sans-ui shadow-lg backdrop-blur-md transition">
         <span id="audioIcon" class="text-sm">🔊</span>
         <span id="audioLabel" class="hidden sm:inline">Musik Natal</span>
     </button>
 
     <!-- Tombol Akses Panel Pengelola (Pojok Kanan Bawah) -->
-    <button data-admin onclick="openAdminAccess()" title="Akses Pengelola" aria-label="Akses Pengelola"
-        id="lockBtn" class="hidden fixed bottom-3 right-3 sm:bottom-4 sm:right-4 z-40 w-9 h-9 rounded-full bg-[#4a0511]/85 border border-[#f5df9c]/35 text-[#f5df9c]/85 hover:text-[#f5df9c] hover:border-[#f5df9c] flex items-center justify-center transition shadow-md">
+    <button data-admin="" onclick="openAdminAccess()" title="Akses Pengelola" aria-label="Akses Pengelola" id="lockBtn" class="hidden fixed bottom-3 right-3 sm:bottom-4 sm:right-4 z-40 w-9 h-9 rounded-full bg-[#4a0511]/85 border border-[#f5df9c]/35 text-[#f5df9c]/85 hover:text-[#f5df9c] hover:border-[#f5df9c] flex items-center justify-center transition shadow-md">
         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
         </svg>
     </button>
 
@@ -268,29 +265,29 @@
         <section id="view-cover" class="w-full max-w-lg sacred-card-frame rounded-xl p-6 sm:p-10 text-center fade-in-view">
 
             <!-- Pemilih 3 Bahasa (ID / IT / EN) -->
-            <div class="relative z-20 flex justify-center gap-1.5 mb-4" data-html2canvas-ignore>
+            <div class="relative z-20 flex justify-center gap-1.5 mb-4" data-html2canvas-ignore="">
                 <button onclick="setLanguage('id')" class="lang-pill lang-btn-id active">
                     <svg class="flag-svg" viewBox="0 0 3 2" aria-hidden="true">
-                        <rect width="3" height="1" y="0" fill="#CE1126"/>
-                        <rect width="3" height="1" y="1" fill="#FFFFFF"/>
+                        <rect width="3" height="1" y="0" fill="#CE1126"></rect>
+                        <rect width="3" height="1" y="1" fill="#FFFFFF"></rect>
                     </svg>
                     <span>ID</span>
                 </button>
                 <button onclick="setLanguage('it')" class="lang-pill lang-btn-it">
                     <svg class="flag-svg" viewBox="0 0 3 2" aria-hidden="true">
-                        <rect width="1" height="2" x="0" fill="#009246"/>
-                        <rect width="1" height="2" x="1" fill="#FFFFFF"/>
-                        <rect width="1" height="2" x="2" fill="#CE2B37"/>
+                        <rect width="1" height="2" x="0" fill="#009246"></rect>
+                        <rect width="1" height="2" x="1" fill="#FFFFFF"></rect>
+                        <rect width="1" height="2" x="2" fill="#CE2B37"></rect>
                     </svg>
                     <span>IT</span>
                 </button>
                 <button onclick="setLanguage('en')" class="lang-pill lang-btn-en">
                     <svg class="flag-svg" viewBox="0 0 60 30" aria-hidden="true">
-                        <rect width="60" height="30" fill="#012169"/>
-                        <path d="M0 0 L60 30 M60 0 L0 30" stroke="#FFFFFF" stroke-width="6"/>
-                        <path d="M0 0 L60 30 M60 0 L0 30" stroke="#C8102E" stroke-width="3.6"/>
-                        <path d="M30 0 V30 M0 15 H60" stroke="#FFFFFF" stroke-width="10"/>
-                        <path d="M30 0 V30 M0 15 H60" stroke="#C8102E" stroke-width="6"/>
+                        <rect width="60" height="30" fill="#012169"></rect>
+                        <path d="M0 0 L60 30 M60 0 L0 30" stroke="#FFFFFF" stroke-width="6"></path>
+                        <path d="M0 0 L60 30 M60 0 L0 30" stroke="#C8102E" stroke-width="3.6"></path>
+                        <path d="M30 0 V30 M0 15 H60" stroke="#FFFFFF" stroke-width="10"></path>
+                        <path d="M30 0 V30 M0 15 H60" stroke="#C8102E" stroke-width="6"></path>
                     </svg>
                     <span>EN</span>
                 </button>
@@ -301,14 +298,14 @@
                 <svg id="coverMainStar" class="w-16 h-16 sm:w-20 sm:h-20 animate-star" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <defs>
                         <radialGradient id="starGlowMain" cx="50%" cy="50%" r="50%">
-                            <stop offset="0%" stop-color="#ffffff"/>
-                            <stop offset="30%" stop-color="#ffd700"/>
-                            <stop offset="100%" stop-color="#d4af37" stop-opacity="0"/>
+                            <stop offset="0%" stop-color="#ffffff"></stop>
+                            <stop offset="30%" stop-color="#ffd700"></stop>
+                            <stop offset="100%" stop-color="#d4af37" stop-opacity="0"></stop>
                         </radialGradient>
                     </defs>
-                    <circle cx="50" cy="50" r="34" fill="url(#starGlowMain)" opacity="0.55"/>
-                    <path d="M50 4 L55 42 L94 50 L55 58 L50 96 L45 58 L6 50 L45 42 Z" fill="#fff8d6"/>
-                    <path d="M50 20 L54 46 L80 50 L54 54 L50 80 L46 54 L20 50 L46 46 Z" fill="#ffd700"/>
+                    <circle cx="50" cy="50" r="34" fill="url(#starGlowMain)" opacity="0.55"></circle>
+                    <path d="M50 4 L55 42 L94 50 L55 58 L50 96 L45 58 L6 50 L45 42 Z" fill="#fff8d6"></path>
+                    <path d="M50 20 L54 46 L80 50 L54 54 L50 80 L46 54 L20 50 L46 46 Z" fill="#ffd700"></path>
                 </svg>
             </div>
 
@@ -319,10 +316,7 @@
             <div class="relative mx-auto w-32 h-32 sm:w-40 sm:h-40 mb-5">
                 <div class="absolute -inset-1.5 rounded-full border border-[#f5df9c]/40"></div>
                 <div class="w-full h-full rounded-full overflow-hidden border border-[#f5df9c]/85 photo-aura bg-[#4a0511]">
-                    <img id="disp-coverPhoto"
-                        onerror="this.onerror=null;this.src='https://placehold.co/400x400/5c0716/f5df9c?text=Seminaristi+Urbano'"
-                        alt="Foto Bersama Seminaristi Indonesiani in Collegio Urbano"
-                        class="w-full h-full object-cover">
+                    <img id="disp-coverPhoto" onerror="this.onerror=null;this.src='https://placehold.co/400x400/5c0716/f5df9c?text=Seminaristi+Urbano'" alt="Foto Bersama Seminaristi Indonesiani in Collegio Urbano" class="w-full h-full object-cover">
                 </div>
             </div>
 
@@ -346,11 +340,10 @@
 
             <!-- Tombol Buka Kartu -->
             <div class="relative z-20 mb-2">
-                <button onclick="openCardWithMusic()"
-                    class="inline-flex items-center gap-2.5 px-7 py-3 rounded-full bg-gradient-to-r from-[#f5df9c] via-[#ffd700] to-[#d4af37] text-[#4a0511] font-cinzel text-xs sm:text-sm font-bold tracking-[0.15em] uppercase shadow-[0_8px_25px_rgba(255,215,0,0.3)] hover:brightness-105 active:scale-95 transition cursor-pointer">
+                <button onclick="openCardWithMusic()" class="inline-flex items-center gap-2.5 px-7 py-3 rounded-full bg-gradient-to-r from-[#f5df9c] via-[#ffd700] to-[#d4af37] text-[#4a0511] font-cinzel text-xs sm:text-sm font-bold tracking-[0.15em] uppercase shadow-[0_8px_25px_rgba(255,215,0,0.3)] hover:brightness-105 active:scale-95 transition cursor-pointer">
                     <span id="disp-openBtn">Buka Kartu Ucapan</span>
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
                     </svg>
                 </button>
             </div>
@@ -359,14 +352,14 @@
             <div class="absolute bottom-3 right-3.5 sm:bottom-4 sm:right-5 pointer-events-none opacity-80">
                 <svg class="w-9 h-8 animate-bell" viewBox="0 0 120 100" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <g transform="rotate(-14 48 35)">
-                        <path d="M48 28 C34 28, 28 46, 24 62 L66 62 C62 46, 56 28, 48 28 Z" fill="#f5df9c" stroke="#fff3b8" stroke-width="1"/>
-                        <circle cx="45" cy="66" r="4" fill="#fff3b8"/>
+                        <path d="M48 28 C34 28, 28 46, 24 62 L66 62 C62 46, 56 28, 48 28 Z" fill="#f5df9c" stroke="#fff3b8" stroke-width="1"></path>
+                        <circle cx="45" cy="66" r="4" fill="#fff3b8"></circle>
                     </g>
                     <g transform="rotate(14 72 35)">
-                        <path d="M72 28 C64 28, 58 46, 54 62 L96 62 C92 46, 86 28, 72 28 Z" fill="#f5df9c" stroke="#fff3b8" stroke-width="1"/>
-                        <circle cx="75" cy="66" r="4" fill="#fff3b8"/>
+                        <path d="M72 28 C64 28, 58 46, 54 62 L96 62 C92 46, 86 28, 72 28 Z" fill="#f5df9c" stroke="#fff3b8" stroke-width="1"></path>
+                        <circle cx="75" cy="66" r="4" fill="#fff3b8"></circle>
                     </g>
-                    <circle cx="60" cy="24" r="4.5" fill="#d93b55" stroke="#f5df9c" stroke-width="1"/>
+                    <circle cx="60" cy="24" r="4.5" fill="#d93b55" stroke="#f5df9c" stroke-width="1"></circle>
                 </svg>
             </div>
         </section>
@@ -377,7 +370,7 @@
         <section id="view-message" class="hidden w-full max-w-2xl sacred-card-frame rounded-xl p-5 sm:p-10">
 
             <!-- Navigasi Atas Dalam Kartu + Pemilih Bahasa -->
-            <div class="relative z-20 flex flex-wrap items-center justify-between gap-2 pb-4 mb-5 border-b border-[#f5df9c]/25" data-html2canvas-ignore>
+            <div class="relative z-20 flex flex-wrap items-center justify-between gap-2 pb-4 mb-5 border-b border-[#f5df9c]/25" data-html2canvas-ignore="">
                 <button onclick="switchView('cover')" class="btn font-cinzel">
                     <span id="disp-backCover">← Sampul</span>
                 </button>
@@ -385,33 +378,32 @@
                 <div class="flex items-center gap-1">
                     <button onclick="setLanguage('id')" class="lang-pill lang-btn-id active">
                         <svg class="flag-svg" viewBox="0 0 3 2" aria-hidden="true">
-                            <rect width="3" height="1" y="0" fill="#CE1126"/>
-                            <rect width="3" height="1" y="1" fill="#FFFFFF"/>
+                            <rect width="3" height="1" y="0" fill="#CE1126"></rect>
+                            <rect width="3" height="1" y="1" fill="#FFFFFF"></rect>
                         </svg>
                         <span>ID</span>
                     </button>
                     <button onclick="setLanguage('it')" class="lang-pill lang-btn-it">
                         <svg class="flag-svg" viewBox="0 0 3 2" aria-hidden="true">
-                            <rect width="1" height="2" x="0" fill="#009246"/>
-                            <rect width="1" height="2" x="1" fill="#FFFFFF"/>
-                            <rect width="1" height="2" x="2" fill="#CE2B37"/>
+                            <rect width="1" height="2" x="0" fill="#009246"></rect>
+                            <rect width="1" height="2" x="1" fill="#FFFFFF"></rect>
+                            <rect width="1" height="2" x="2" fill="#CE2B37"></rect>
                         </svg>
                         <span>IT</span>
                     </button>
                     <button onclick="setLanguage('en')" class="lang-pill lang-btn-en">
                         <svg class="flag-svg" viewBox="0 0 60 30" aria-hidden="true">
-                            <rect width="60" height="30" fill="#012169"/>
-                            <path d="M0 0 L60 30 M60 0 L0 30" stroke="#FFFFFF" stroke-width="6"/>
-                            <path d="M0 0 L60 30 M60 0 L0 30" stroke="#C8102E" stroke-width="3.6"/>
-                            <path d="M30 0 V30 M0 15 H60" stroke="#FFFFFF" stroke-width="10"/>
-                            <path d="M30 0 V30 M0 15 H60" stroke="#C8102E" stroke-width="6"/>
+                            <rect width="60" height="30" fill="#012169"></rect>
+                            <path d="M0 0 L60 30 M60 0 L0 30" stroke="#FFFFFF" stroke-width="6"></path>
+                            <path d="M0 0 L60 30 M60 0 L0 30" stroke="#C8102E" stroke-width="3.6"></path>
+                            <path d="M30 0 V30 M0 15 H60" stroke="#FFFFFF" stroke-width="10"></path>
+                            <path d="M30 0 V30 M0 15 H60" stroke="#C8102E" stroke-width="6"></path>
                         </svg>
                         <span>EN</span>
                     </button>
                 </div>
 
-                <button onclick="openPaintingModal()"
-                    class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#4a0511]/90 border border-[#f5df9c]/60 text-[#f5df9c] hover:bg-[#f5df9c] hover:text-[#4a0511] font-cinzel text-[11px] font-semibold tracking-wider shadow-md transition">
+                <button onclick="openPaintingModal()" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#4a0511]/90 border border-[#f5df9c]/60 text-[#f5df9c] hover:bg-[#f5df9c] hover:text-[#4a0511] font-cinzel text-[11px] font-semibold tracking-wider shadow-md transition">
                     <span id="disp-galleryBtn">✦ Galeri Lukisan</span>
                 </button>
             </div>
@@ -419,9 +411,9 @@
             <!-- Bintang Timur Pemersatu -->
             <div class="flex justify-center mb-3 stagger-item stagger-1">
                 <svg class="w-10 h-10 animate-star" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <circle cx="50" cy="50" r="24" fill="#ffd700" opacity="0.22"/>
-                    <path d="M50 6 L55 43 L92 50 L55 57 L50 94 L45 57 L8 50 L45 43 Z" fill="#fff5cc"/>
-                    <path d="M50 24 L54 46 L76 50 L54 54 L50 76 L46 54 L24 50 L46 46 Z" fill="#ffd700"/>
+                    <circle cx="50" cy="50" r="24" fill="#ffd700" opacity="0.22"></circle>
+                    <path d="M50 6 L55 43 L92 50 L55 57 L50 94 L45 57 L8 50 L45 43 Z" fill="#fff5cc"></path>
+                    <path d="M50 24 L54 46 L76 50 L54 54 L50 76 L46 54 L24 50 L46 46 Z" fill="#ffd700"></path>
                 </svg>
             </div>
 
@@ -441,9 +433,8 @@
             </div>
 
             <!-- Doa Natal Interaktif (Accordion) -->
-            <div class="relative mb-6 stagger-item stagger-3" data-html2canvas-ignore>
-                <button onclick="togglePrayer()"
-                    class="w-full flex items-center justify-between px-4 py-3 rounded-lg bg-[#4a0511]/75 border border-[#f5df9c]/40 hover:border-[#f5df9c]/75 text-[#f5df9c] font-cinzel text-xs sm:text-sm tracking-[0.12em] uppercase transition">
+            <div class="relative mb-6 stagger-item stagger-3" data-html2canvas-ignore="">
+                <button onclick="togglePrayer()" class="w-full flex items-center justify-between px-4 py-3 rounded-lg bg-[#4a0511]/75 border border-[#f5df9c]/40 hover:border-[#f5df9c]/75 text-[#f5df9c] font-cinzel text-xs sm:text-sm tracking-[0.12em] uppercase transition">
                     <span id="disp-prayerTitle">✦ Doa Natal</span>
                     <span id="prayerToggleIcon" class="text-base leading-none">+</span>
                 </button>
@@ -468,18 +459,16 @@
             </div>
 
             <!-- Bar Aksi Interaktif: Unduh Gambar & Bagikan -->
-            <div class="relative mt-7 pt-4 border-t border-[#f5df9c]/20 flex flex-wrap items-center justify-center gap-2.5 stagger-item stagger-4" data-html2canvas-ignore>
-                <button onclick="downloadCardAsImage()"
-                    class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#f5df9c] text-[#4a0511] font-sans-ui text-xs font-semibold hover:brightness-105 transition shadow-md">
+            <div class="relative mt-7 pt-4 border-t border-[#f5df9c]/20 flex flex-wrap items-center justify-center gap-2.5 stagger-item stagger-4" data-html2canvas-ignore="">
+                <button onclick="downloadCardAsImage()" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#f5df9c] text-[#4a0511] font-sans-ui text-xs font-semibold hover:brightness-105 transition shadow-md">
                     <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5 5-5M12 15V3"/>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5 5-5M12 15V3"></path>
                     </svg>
                     <span id="disp-downloadBtn">Unduh Kartu (Gambar)</span>
                 </button>
-                <button onclick="shareCurrentCard()"
-                    class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#4a0511] border border-[#f5df9c]/50 text-[#f5df9c] hover:bg-[#f5df9c]/15 font-sans-ui text-xs font-medium transition">
+                <button onclick="shareCurrentCard()" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#4a0511] border border-[#f5df9c]/50 text-[#f5df9c] hover:bg-[#f5df9c]/15 font-sans-ui text-xs font-medium transition">
                     <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"/>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"></path>
                     </svg>
                     <span id="disp-shareBtn">Bagikan Kartu</span>
                 </button>
@@ -502,7 +491,7 @@
             <div class="relative z-10 flex items-center justify-between pb-3 mb-4 border-b border-[#f5df9c]/30">
                 <div class="flex items-center gap-2.5">
                     <svg class="w-6 h-6 animate-star flex-shrink-0" viewBox="0 0 100 100" fill="none">
-                        <path d="M50 6 L55 43 L92 50 L55 57 L50 94 L45 57 L8 50 L45 43 Z" fill="#ffd700"/>
+                        <path d="M50 6 L55 43 L92 50 L55 57 L50 94 L45 57 L8 50 L45 43 Z" fill="#ffd700"></path>
                     </svg>
                     <div>
                         <p id="disp-gallerySub" class="font-cinzel text-[11px] tracking-[0.2em] text-[#f5df9c] uppercase"></p>
@@ -541,7 +530,7 @@
     </div>
 
     <!-- MODAL AKSES PANEL PENGELOLA -->
-    <div data-admin id="adminLoginModal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm flex items-center justify-center p-4 font-sans-ui">
+    <div data-admin="" id="adminLoginModal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm flex items-center justify-center p-4 font-sans-ui">
         <div class="w-full max-w-md sacred-card-frame rounded-xl p-6 sm:p-8 fade-in-view">
             <div class="relative z-10 space-y-4">
                 <div class="flex items-center justify-between">
@@ -552,8 +541,8 @@
                     Kelola daftar penerima, foto sampul &amp; 3 foto bersama, nama 4 frater, teks ucapan 3 bahasa, dan galeri 3 lukisan. Perubahan baru terlihat oleh penerima setelah index.html diunduh lalu diunggah ke GitHub.
                 </p>
                 <form onsubmit="adminLogin(event)" class="space-y-2.5">
-                    <input id="loginUser" class="inp" placeholder="Nama pengguna" autocomplete="username" autocapitalize="none" spellcheck="false" required>
-                    <input id="loginPass" type="password" class="inp" placeholder="Kata sandi" autocomplete="current-password" required>
+                    <input id="loginUser" class="inp" placeholder="Nama pengguna" autocomplete="username" autocapitalize="none" spellcheck="false" required="">
+                    <input id="loginPass" type="password" class="inp" placeholder="Kata sandi" autocomplete="current-password" required="">
                     <p id="loginError" class="hidden text-xs text-amber-300"></p>
                     <button id="loginBtn" class="w-full py-2.5 rounded-lg bg-gradient-to-r from-[#f5df9c] to-[#d4af37] text-[#4a0511] font-semibold text-sm">Masuk Panel Pengelola</button>
                 </form>
@@ -562,7 +551,7 @@
     </div>
 
     <!-- DRAWER PANEL PENGELOLA -->
-    <div data-admin id="adminPanelDrawer" class="fixed inset-0 z-50 hidden bg-black/75 backdrop-blur-sm flex justify-end font-sans-ui">
+    <div data-admin="" id="adminPanelDrawer" class="fixed inset-0 z-50 hidden bg-black/75 backdrop-blur-sm flex justify-end font-sans-ui">
         <div class="w-full max-w-2xl bg-[#38030c] border-l border-[#f5df9c]/40 h-full flex flex-col text-[#fffcf5] shadow-2xl">
 
             <div class="p-4 sm:p-5 bg-[#4a0511] border-b border-[#f5df9c]/30 flex items-center justify-between gap-2">
@@ -712,243 +701,7 @@
     <div id="toast" class="fixed top-4 left-1/2 -translate-x-1/2 z-[60] hidden px-4 py-2 rounded-full bg-[#4a0511] border border-[#ffd700] text-xs font-sans-ui shadow-xl"></div>
 
     <!-- KONFIGURASI JSON UTAMA (Untuk Ekspor Stabil via DOMParser) -->
-    <script type="application/json" id="card-config">
-{
-  "baseUrl": "",
-  "musicUrl": "",
-  "waTemplate": "Kartu Ucapan Natal 2026 & Tahun Baru 2027 untuk Yang Terkasih {nama}. Silakan buka kartu ucapan dari Komunitas Fratres Indonesia Collegio Urbano melalui tautan berikut: {link}",
-  "coverPhoto": "",
-  "groupPhotos": [
-    {
-      "url": "",
-      "caption": {
-        "id": "Persaudaraan di Collegio Urbano",
-        "it": "Fraternità al Collegio Urbano",
-        "en": "Brotherhood at Collegio Urbano"
-      }
-    },
-    {
-      "url": "",
-      "caption": {
-        "id": "Misa & Doa Bersama",
-        "it": "Messa e Preghiera Insieme",
-        "en": "Mass & Prayer Together"
-      }
-    },
-    {
-      "url": "",
-      "caption": {
-        "id": "Keluarga Besar di Roma",
-        "it": "La Nostra Famiglia a Roma",
-        "en": "Our Family in Rome"
-      }
-    }
-  ],
-  "communityName": "Komunitas Fratres Indonesia Collegio Urbano",
-  "fraters": [
-    {
-      "baseName": "Andrew Evaldo",
-      "prefix": {
-        "id": "Fr.",
-        "it": "",
-        "en": "Br."
-      },
-      "diocese": {
-        "id": "Keuskupan Ruteng",
-        "it": "Diocesi di Ruteng",
-        "en": "Diocese of Ruteng"
-      }
-    },
-    {
-      "baseName": "Hanry Sihotang",
-      "prefix": {
-        "id": "Fr.",
-        "it": "",
-        "en": "Br."
-      },
-      "diocese": {
-        "id": "Keuskupan Agung Medan",
-        "it": "Arcidiocesi di Medan",
-        "en": "Archdiocese of Medan"
-      }
-    },
-    {
-      "baseName": "Richard Sadin",
-      "prefix": {
-        "id": "Fr.",
-        "it": "",
-        "en": "Br."
-      },
-      "diocese": {
-        "id": "Keuskupan Agung Jakarta",
-        "it": "Arcidiocesi di Giacarta",
-        "en": "Archdiocese of Jakarta"
-      }
-    },
-    {
-      "baseName": "Tobit Junius",
-      "prefix": {
-        "id": "Fr.",
-        "it": "",
-        "en": "Br."
-      },
-      "diocese": {
-        "id": "Keuskupan Agung Medan",
-        "it": "Arcidiocesi di Medan",
-        "en": "Archdiocese of Medan"
-      }
-    }
-  ],
-  "i18n": {
-    "id": {
-      "subTop": "Natal 2026",
-      "subBottom": "Tahun Baru 2027",
-      "coverTitle": "SELAMAT HARI NATAL 2026 DAN TAHUN BARU 2027",
-      "mottoTrans": "KAMI TELAH MELIHAT BINTANGNYA DI TIMUR",
-      "mottoRef": "Matius 2:2",
-      "dearLabel": "Kepada Yang Terkasih,",
-      "defaultRecipient": "Sahabat & Keluarga Terkasih",
-      "openBtn": "Buka Kartu Ucapan",
-      "backCover": "← Sampul",
-      "galleryBtn": "✦ Galeri Lukisan",
-      "body": "Dalam keheningan malam Natal, ketika Sang Sabda hadir di tengah dunia sebagai manusia, kita kembali diingatkan akan kasih Allah yang begitu dekat dengan kehidupan kita.\n\nDengan penuh syukur, kami menyampaikan terima kasih atas kebersamaan, doa, perhatian, dan persaudaraan yang telah kita bagikan sepanjang tahun 2026.\n\nSemoga terang kelahiran Kristus senantiasa menyertai setiap langkah kehidupan kita, menghadirkan kedamaian dalam keluarga, meneguhkan iman di tengah tantangan, serta menumbuhkan kasih dan pengharapan baru dalam menyongsong Tahun Baru 2027.",
-      "scriptureQuote": "“Sabda itu telah menjadi daging dan diam di antara kita, dan kita telah melihat kemuliaan-Nya.”",
-      "scriptureRef": "— Yohanes 1:14 —",
-      "prayerTitle": "✦ Doa Natal",
-      "prayerText": "Ya Tuhan Yesus Kristus, Terang Sejati yang hadir di tengah dunia, tinggallah senantiasa dalam hati dan keluarga kami. Terangilah perjalanan hidup kami dengan kasih-Mu, teguhkanlah iman kami, dan jadikanlah kami pembawa damai serta pengharapan bagi sesama. Amin.",
-      "photosHeading": "✦ Momen Kebersamaan Kami ✦",
-      "closingText": "Salam dan doa dari kami di Natal 2026 dan Tahun Baru 2027,",
-      "communityName": "Komunitas Fratres Indonesia Collegio Urbano",
-      "downloadBtn": "Unduh Kartu (Gambar)",
-      "shareBtn": "Bagikan Kartu",
-      "gallerySub": "Kontemplasi Seni Sakral",
-      "galleryTitle": "Galeri Lukisan Malam Natal",
-      "reflectionLabel": "Pertanyaan Refleksi",
-      "prevPaint": "← Lukisan Sebelumnya",
-      "nextPaint": "Lukisan Berikutnya →",
-      "choice": "Pilihan"
-    },
-    "it": {
-      "subTop": "Natale 2026",
-      "subBottom": "Anno Nuovo 2027",
-      "coverTitle": "BUON NATALE 2026 E FELICE ANNO NUOVO 2027!",
-      "mottoTrans": "ABBIAMO VISTO LA SUA STELLA IN ORIENTE",
-      "mottoRef": "Matteo 2:2",
-      "dearLabel": "Carissimi,",
-      "defaultRecipient": "Amici e Famiglia",
-      "openBtn": "Apri il Biglietto",
-      "backCover": "← Copertina",
-      "galleryBtn": "✦ Galleria d'Arte",
-      "body": "Nel silenzio di Natale, quando il Verbo si fa carne in mezzo a noi, ci viene ricordato quanto Dio sia vicino alla nostra vita di ogni giorno.\n\nGrazie di cuore per la vicinanza, le preghiere, l'affetto e le risate condivise durante tutto il 2026.\n\nChe la luce del Bambino Gesù accompagni i vostri passi, porti serenità in casa, tenga forte la fede e faccia sbocciare tanta speranza per il 2027.",
-      "scriptureQuote": "“E il Verbo si fece carne e venne ad abitare in mezzo a noi; e noi abbiamo contemplato la sua gloria.”",
-      "scriptureRef": "— Giovanni 1:14 —",
-      "prayerTitle": "✦ Preghiera di Natale",
-      "prayerText": "Gesù, Luce Vera in mezzo a noi, resta sempre nei nostri cuori e nelle nostre case. Scalda il nostro cammino con il tuo amore, sostieni la nostra fede e aiutaci a portare pace e sorrisi attorno a noi. Amen.",
-      "photosHeading": "✦ I Nostri Momenti Insieme ✦",
-      "closingText": "Un abbraccio e tante preghiere da noi per Natale 2026 e per il 2027,",
-      "communityName": "Seminaristi Indonesiani in Collegio Urbano",
-      "downloadBtn": "Scarica Immagine",
-      "shareBtn": "Condividi",
-      "gallerySub": "Contemplazione d'Arte Sacra",
-      "galleryTitle": "Galleria della Natività",
-      "reflectionLabel": "Domanda di Riflessione",
-      "prevPaint": "← Opera Precedente",
-      "nextPaint": "Opera Successiva →",
-      "choice": "Scelta"
-    },
-    "en": {
-      "subTop": "Christmas 2026",
-      "subBottom": "New Year 2027",
-      "coverTitle": "MERRY CHRISTMAS 2026 AND HAPPY NEW YEAR 2027",
-      "mottoTrans": "WE HAVE SEEN HIS STAR IN THE EAST",
-      "mottoRef": "Matthew 2:2",
-      "dearLabel": "Dearly Beloved,",
-      "defaultRecipient": "Dear Friends & Family",
-      "openBtn": "Open Greeting Card",
-      "backCover": "← Cover",
-      "galleryBtn": "✦ Art Gallery",
-      "body": "In the sacred stillness of Christmas night, as the Eternal Word takes flesh among us, we are once more reminded of the boundless mercy of God abiding in our midst.\n\nWith profound gratitude, we offer our thanks for the fellowship, intercessions, care, and fraternal bonds we have shared throughout the year 2026.\n\nMay the light of Christ's Nativity ever accompany our pilgrimage, bestow peace upon your households, fortify our faith in trial, and kindle renewed charity and hope as we enter the New Year 2027.",
-      "scriptureQuote": "“And the Word became flesh and lived among us, and we have seen his glory.”",
-      "scriptureRef": "— John 1:14 —",
-      "prayerTitle": "✦ Christmas Prayer",
-      "prayerText": "O Lord Jesus Christ, True Light entering the world, abide perpetually within our hearts and households. Illumine our journey with Your grace, confirm our faith, and make us faithful instruments of peace and hope for all. Amen.",
-      "photosHeading": "✦ Our Moments Together ✦",
-      "closingText": "In fraternal charity and prayer this Nativity 2026 and New Year 2027,",
-      "communityName": "Community of Indonesian Seminarians in Collegio Urbano",
-      "downloadBtn": "Download Card (Image)",
-      "shareBtn": "Share Card",
-      "gallerySub": "Sacred Art Contemplation",
-      "galleryTitle": "Nativity Painting Gallery",
-      "reflectionLabel": "Reflection Question",
-      "prevPaint": "← Previous Painting",
-      "nextPaint": "Next Painting →",
-      "choice": "Choice"
-    }
-  },
-  "paintings": [
-    {
-      "title": "Adoration of the Shepherds",
-      "artist": "Gerard van Honthorst (1622)",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Gerard_van_Honthorst_-_Adoration_of_the_Shepherds_%281622%29.jpg/960px-Gerard_van_Honthorst_-_Adoration_of_the_Shepherds_%281622%29.jpg",
-      "verse": {
-        "id": "“Terang itu bercahaya di dalam kegelapan dan kegelapan itu tidak menguasainya.” — Yohanes 1:5",
-        "it": "“La luce splende nelle tenebre e le tenebre non l'hanno vinta.” — Giovanni 1:5",
-        "en": "“The light shines in the darkness, and the darkness did not overcome it.” — John 1:5"
-      },
-      "reflection": {
-        "id": "Cahaya ilahi memancar langsung dari wajah Kanak-kanak Yesus yang terbaring di palungan, menerangi Bunda Maria, Santo Yosef, dan para gembala sederhana yang datang menyembah dengan hati penuh syukur.",
-        "it": "La luce divina irradia direttamente dal volto del Bambino Gesù nella mangiatoia, illuminando Maria, Giuseppe e i pastori umili giunti ad adorare con cuore riconoscente.",
-        "en": "Divine light radiates directly from the face of the Child Jesus in the manger, illuminating Mary, Joseph, and the humble shepherds who came to adore with grateful hearts."
-      },
-      "question": {
-        "id": "Sudahkah saya membiarkan terang Kristus menerangi kehidupan saya?",
-        "it": "Ho lasciato che la luce di Cristo illumini la mia vita?",
-        "en": "Have I allowed the light of Christ to illuminate my life?"
-      }
-    },
-    {
-      "title": "The Nativity (La Notte)",
-      "artist": "Antonio da Correggio (1529–1530)",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Correggio_-_Adoration_of_the_Shepherds_-_Google_Art_Project.jpg/960px-Correggio_-_Adoration_of_the_Shepherds_-_Google_Art_Project.jpg",
-      "verse": {
-        "id": "“Kemuliaan bagi Allah di tempat yang mahatinggi dan damai sejahtera di bumi.” — Lukas 2:14",
-        "it": "“Gloria a Dio nel più alto dei cieli e sulla terra pace agli uomini.” — Luca 2:14",
-        "en": "“Glory to God in the highest heaven, and on earth peace among those whom he favors.” — Luke 2:14"
-      },
-      "reflection": {
-        "id": "Correggio melukiskan kelembutan kasih seorang ibu yang mendekap Putra Allah dengan penuh kekaguman di tengah cahaya surgawi yang memancar dari Sang Bayi.",
-        "it": "Correggio dipinge la tenerezza di una madre che stringe il Figlio di Dio con stupore, avvolta dalla luce celeste che s'irradia dal Bambino.",
-        "en": "Correggio portrays the tenderness of a mother holding the Son of God in wonder, bathed in the heavenly radiance shining from the Child."
-      },
-      "question": {
-        "id": "Di manakah saya menemukan kehadiran Allah dalam hal-hal sederhana?",
-        "it": "Dove scopro la presenza di Dio nelle cose semplici?",
-        "en": "Where do I discover God's presence in simple things?"
-      }
-    },
-    {
-      "title": "Nativity with St. Francis and St. Lawrence",
-      "artist": "Caravaggio (1600)",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Caravaggio_-_Nativit%C3%A0_con_i_santi_Lorenzo_e_Francesco_d%27Assisi.jpg/960px-Caravaggio_-_Nativit%C3%A0_con_i_santi_Lorenzo_e_Francesco_d%27Assisi.jpg",
-      "verse": {
-        "id": "“Segala sesuatu yang kamu lakukan untuk salah seorang dari saudara-Ku yang paling hina ini, kamu telah melakukannya untuk Aku.” — Matius 25:40",
-        "it": "“Tutto quello che avete fatto a uno solo di questi miei fratelli più piccoli, l'avete fatto a me.” — Matteo 25:40",
-        "en": "“Just as you did it to one of the least of these brothers and sisters of mine, you did it to me.” — Matthew 25:40"
-      },
-      "reflection": {
-        "id": "Dalam kesahajaan kandang yang gelap, Santo Fransiskus dan Santo Laurensius merenungkan misteri Inkarnasi: Allah hadir di tengah kerapuhan manusia.",
-        "it": "Nella povertà della stalla, san Francesco e san Lorenzo contemplano il mistero dell'Incarnazione: Dio sceglie di abitare la fragilità umana.",
-        "en": "In the humility of the stable, St. Francis and St. Lawrence contemplate the Incarnation: God chooses to dwell amid human fragility."
-      },
-      "question": {
-        "id": "Apakah hati saya terbuka untuk menerima Kristus yang hadir dalam diri sesama?",
-        "it": "Il mio cuore è aperto ad accogliere Cristo presente nei fratelli?",
-        "en": "Is my heart open to welcome Christ present in my neighbors?"
-      }
-    }
-  ]
-}
-</script>
+    <script type="application/json" id="card-config">{"baseUrl":"","musicUrl":"https://evaldoandrewcerfvolant.github.io/Natal-2026/musik-natal.mp3","waTemplate":"Kartu Ucapan Natal 2026 & Tahun Baru 2027 untuk Yang Terkasih {nama}. Silakan buka kartu ucapan dari Komunitas Fratres Indonesia Collegio Urbano melalui tautan berikut: {link}","coverPhoto":"","groupPhotos":[{"url":"","caption":{"id":"","it":"Fraternità al Collegio Urbano","en":"Brotherhood at Collegio Urbano"}},{"url":"","caption":{"id":"","it":"Messa e Preghiera Insieme","en":"Mass & Prayer Together"}},{"url":"","caption":{"id":"","it":"La Nostra Famiglia a Roma","en":"Our Family in Rome"}}],"communityName":"Komunitas Fratres Indonesia Collegio Urbano","fraters":[{"baseName":"Andrew Evaldo","prefix":{"id":"Fr.","it":"","en":"Br."},"diocese":{"id":"Keuskupan Ruteng","it":"Diocesi di Ruteng","en":"Diocese of Ruteng"}},{"baseName":"Hanry Sihotang","prefix":{"id":"Fr.","it":"","en":"Br."},"diocese":{"id":"Keuskupan Agung Medan","it":"Arcidiocesi di Medan","en":"Archdiocese of Medan"}},{"baseName":"Richard Sadin","prefix":{"id":"Fr.","it":"","en":"Br."},"diocese":{"id":"Keuskupan Agung Jakarta","it":"Arcidiocesi di Giacarta","en":"Archdiocese of Jakarta"}},{"baseName":"Tobit Junius","prefix":{"id":"Fr.","it":"","en":"Br."},"diocese":{"id":"Keuskupan Agung Medan","it":"Arcidiocesi di Medan","en":"Archdiocese of Medan"}}],"i18n":{"id":{"subTop":"Natal 2026","subBottom":"Tahun Baru 2027","coverTitle":"SELAMAT HARI NATAL 2026 DAN TAHUN BARU 2027","mottoTrans":"KAMI TELAH MELIHAT BINTANGNYA DI TIMUR","mottoRef":"Matius 2:2","dearLabel":"Kepada Yang Terkasih,","defaultRecipient":"Sahabat & Keluarga Terkasih","openBtn":"Buka Kartu Ucapan","backCover":"← Sampul","galleryBtn":"✦ Galeri Lukisan","body":"Dalam keheningan malam Natal, ketika Sang Sabda hadir di tengah dunia sebagai manusia, kita kembali diingatkan akan kasih Allah yang begitu dekat dengan kehidupan kita.\n\nDengan penuh syukur, kami menyampaikan terima kasih atas kebersamaan, doa, perhatian, dan persaudaraan yang telah kita bagikan sepanjang tahun 2026.\n\nSemoga terang kelahiran Kristus senantiasa menyertai setiap langkah kehidupan kita, menghadirkan kedamaian dalam keluarga, meneguhkan iman di tengah tantangan, serta menumbuhkan kasih dan pengharapan baru dalam menyongsong Tahun Baru 2027.","scriptureQuote":"“Sabda itu telah menjadi daging dan diam di antara kita, dan kita telah melihat kemuliaan-Nya.”","scriptureRef":"— Yohanes 1:14 —","prayerTitle":"✦ Doa Natal","prayerText":"Ya Tuhan Yesus Kristus, Terang Sejati yang hadir di tengah dunia, tinggallah senantiasa dalam hati dan keluarga kami. Terangilah perjalanan hidup kami dengan kasih-Mu, teguhkanlah iman kami, dan jadikanlah kami pembawa damai serta pengharapan bagi sesama. Amin.","photosHeading":"✦ Momen Kebersamaan Kami ✦","closingText":"Salam dan doa dari kami di Natal 2026 dan Tahun Baru 2027,","communityName":"Komunitas Fratres Indonesia Collegio Urbano","downloadBtn":"Unduh Kartu (Gambar)","shareBtn":"Bagikan Kartu","gallerySub":"Kontemplasi Seni Sakral","galleryTitle":"Galeri Lukisan Malam Natal","reflectionLabel":"Pertanyaan Refleksi","prevPaint":"← Lukisan Sebelumnya","nextPaint":"Lukisan Berikutnya →","choice":"Pilihan"},"it":{"subTop":"Natale 2026","subBottom":"Anno Nuovo 2027","coverTitle":"BUON NATALE 2026 E FELICE ANNO NUOVO 2027!","mottoTrans":"ABBIAMO VISTO LA SUA STELLA IN ORIENTE","mottoRef":"Matteo 2:2","dearLabel":"Carissimi,","defaultRecipient":"Amici e Famiglia","openBtn":"Apri il Biglietto","backCover":"← Copertina","galleryBtn":"✦ Galleria d'Arte","body":"Nel silenzio di Natale, quando il Verbo si fa carne in mezzo a noi, ci viene ricordato quanto Dio sia vicino alla nostra vita di ogni giorno.\n\nGrazie di cuore per la vicinanza, le preghiere, l'affetto e le risate condivise durante tutto il 2026.\n\nChe la luce del Bambino Gesù accompagni i vostri passi, porti serenità in casa, tenga forte la fede e faccia sbocciare tanta speranza per il 2027.","scriptureQuote":"“E il Verbo si fece carne e venne ad abitare in mezzo a noi; e noi abbiamo contemplato la sua gloria.”","scriptureRef":"— Giovanni 1:14 —","prayerTitle":"✦ Preghiera di Natale","prayerText":"Gesù, Luce Vera in mezzo a noi, resta sempre nei nostri cuori e nelle nostre case. Scalda il nostro cammino con il tuo amore, sostieni la nostra fede e aiutaci a portare pace e sorrisi attorno a noi. Amen.","photosHeading":"✦ I Nostri Momenti Insieme ✦","closingText":"Un abbraccio e tante preghiere da noi per Natale 2026 e per il 2027,","communityName":"Seminaristi Indonesiani in Collegio Urbano","downloadBtn":"Scarica Immagine","shareBtn":"Condividi","gallerySub":"Contemplazione d'Arte Sacra","galleryTitle":"Galleria della Natività","reflectionLabel":"Domanda di Riflessione","prevPaint":"← Opera Precedente","nextPaint":"Opera Successiva →","choice":"Scelta"},"en":{"subTop":"Christmas 2026","subBottom":"New Year 2027","coverTitle":"MERRY CHRISTMAS 2026 AND HAPPY NEW YEAR 2027","mottoTrans":"WE HAVE SEEN HIS STAR IN THE EAST","mottoRef":"Matthew 2:2","dearLabel":"Dearly Beloved,","defaultRecipient":"Dear Friends & Family","openBtn":"Open Greeting Card","backCover":"← Cover","galleryBtn":"✦ Art Gallery","body":"In the sacred stillness of Christmas night, as the Eternal Word takes flesh among us, we are once more reminded of the boundless mercy of God abiding in our midst.\n\nWith profound gratitude, we offer our thanks for the fellowship, intercessions, care, and fraternal bonds we have shared throughout the year 2026.\n\nMay the light of Christ's Nativity ever accompany our pilgrimage, bestow peace upon your households, fortify our faith in trial, and kindle renewed charity and hope as we enter the New Year 2027.","scriptureQuote":"“And the Word became flesh and lived among us, and we have seen his glory.”","scriptureRef":"— John 1:14 —","prayerTitle":"✦ Christmas Prayer","prayerText":"O Lord Jesus Christ, True Light entering the world, abide perpetually within our hearts and households. Illumine our journey with Your grace, confirm our faith, and make us faithful instruments of peace and hope for all. Amen.","photosHeading":"✦ Our Moments Together ✦","closingText":"In fraternal charity and prayer this Nativity 2026 and New Year 2027,","communityName":"Community of Indonesian Seminarians in Collegio Urbano","downloadBtn":"Download Card (Image)","shareBtn":"Share Card","gallerySub":"Sacred Art Contemplation","galleryTitle":"Nativity Painting Gallery","reflectionLabel":"Reflection Question","prevPaint":"← Previous Painting","nextPaint":"Next Painting →","choice":"Choice"}},"paintings":[{"title":"Adoration of the Shepherds","artist":"Gerard van Honthorst (1622)","image":"https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Gerard_van_Honthorst_-_Adoration_of_the_Shepherds_%281622%29.jpg/960px-Gerard_van_Honthorst_-_Adoration_of_the_Shepherds_%281622%29.jpg","verse":{"id":"“Terang itu bercahaya di dalam kegelapan dan kegelapan itu tidak menguasainya.” — Yohanes 1:5","it":"“La luce splende nelle tenebre e le tenebre non l'hanno vinta.” — Giovanni 1:5","en":"“The light shines in the darkness, and the darkness did not overcome it.” — John 1:5"},"reflection":{"id":"Cahaya ilahi memancar langsung dari wajah Kanak-kanak Yesus yang terbaring di palungan, menerangi Bunda Maria, Santo Yosef, dan para gembala sederhana yang datang menyembah dengan hati penuh syukur.","it":"La luce divina irradia direttamente dal volto del Bambino Gesù nella mangiatoia, illuminando Maria, Giuseppe e i pastori umili giunti ad adorare con cuore riconoscente.","en":"Divine light radiates directly from the face of the Child Jesus in the manger, illuminating Mary, Joseph, and the humble shepherds who came to adore with grateful hearts."},"question":{"id":"Sudahkah saya membiarkan terang Kristus menerangi kehidupan saya?","it":"Ho lasciato che la luce di Cristo illumini la mia vita?","en":"Have I allowed the light of Christ to illuminate my life?"}},{"title":"The Nativity (La Notte)","artist":"Antonio da Correggio (1529–1530)","image":"https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Correggio_-_Adoration_of_the_Shepherds_-_Google_Art_Project.jpg/960px-Correggio_-_Adoration_of_the_Shepherds_-_Google_Art_Project.jpg","verse":{"id":"“Kemuliaan bagi Allah di tempat yang mahatinggi dan damai sejahtera di bumi.” — Lukas 2:14","it":"“Gloria a Dio nel più alto dei cieli e sulla terra pace agli uomini.” — Luca 2:14","en":"“Glory to God in the highest heaven, and on earth peace among those whom he favors.” — Luke 2:14"},"reflection":{"id":"Correggio melukiskan kelembutan kasih seorang ibu yang mendekap Putra Allah dengan penuh kekaguman di tengah cahaya surgawi yang memancar dari Sang Bayi.","it":"Correggio dipinge la tenerezza di una madre che stringe il Figlio di Dio con stupore, avvolta dalla luce celeste che s'irradia dal Bambino.","en":"Correggio portrays the tenderness of a mother holding the Son of God in wonder, bathed in the heavenly radiance shining from the Child."},"question":{"id":"Di manakah saya menemukan kehadiran Allah dalam hal-hal sederhana?","it":"Dove scopro la presenza di Dio nelle cose semplici?","en":"Where do I discover God's presence in simple things?"}},{"title":"Nativity with St. Francis and St. Lawrence","artist":"Caravaggio (1600)","image":"https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Caravaggio_-_Nativit%C3%A0_con_i_santi_Lorenzo_e_Francesco_d%27Assisi.jpg/960px-Caravaggio_-_Nativit%C3%A0_con_i_santi_Lorenzo_e_Francesco_d%27Assisi.jpg","verse":{"id":"“Segala sesuatu yang kamu lakukan untuk salah seorang dari saudara-Ku yang paling hina ini, kamu telah melakukannya untuk Aku.” — Matius 25:40","it":"“Tutto quello che avete fatto a uno solo di questi miei fratelli più piccoli, l'avete fatto a me.” — Matteo 25:40","en":"“Just as you did it to one of the least of these brothers and sisters of mine, you did it to me.” — Matthew 25:40"},"reflection":{"id":"Dalam kesahajaan kandang yang gelap, Santo Fransiskus dan Santo Laurensius merenungkan misteri Inkarnasi: Allah hadir di tengah kerapuhan manusia.","it":"Nella povertà della stalla, san Francesco e san Lorenzo contemplano il mistero dell'Incarnazione: Dio sceglie di abitare la fragilità umana.","en":"In the humility of the stable, St. Francis and St. Lawrence contemplate the Incarnation: God chooses to dwell amid human fragility."},"question":{"id":"Apakah hati saya terbuka untuk menerima Kristus yang hadir dalam diri sesama?","it":"Il mio cuore è aperto ad accogliere Cristo presente nei fratelli?","en":"Is my heart open to welcome Christ present in my neighbors?"}}],"rev":1798064954144}</script>
 
     <!-- SCRIPT UTAMA -->
     <script>
@@ -1263,7 +1016,7 @@
             initSnow();
         };
     </script>
-    <script data-admin>
+    <script data-admin="">
         // Dijalankan sebelum halaman diubah, sehingga ekspor selalu bersih
         const PRISTINE = document.documentElement.outerHTML;
         const STORE = 'natal2026-urbano-recipients';
@@ -1620,6 +1373,4 @@
             setTimeout(() => URL.revokeObjectURL(a.href), 1000);
             toast(a.download + ' diunduh.');
         }
-    </script>
-</body>
-</html>
+    </script></body></html>
